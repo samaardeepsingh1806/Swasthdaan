@@ -12,6 +12,9 @@
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
 
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_Website-DC0000?style=for-the-badge&logo=vercel&logoColor=white)](https://swasthdaan-seven.vercel.app/)
+
 </div>
 
 ---
